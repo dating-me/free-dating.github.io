@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Find Real Singles Near You</title>
+<meta name="description" content="Meet verified singles from USA, UK & Canada. Fast sign-up and private chats.">
+<style>
+:root{--accent:#ff3366;--accent-dark:#e60058;--muted:#777;--bg:#fff;}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:#222;-webkit-font-smoothing:antialiased;}
+.topbar{position:fixed;top:12px;right:16px;z-index:60;}
+.menu-btn{background:rgba(255,255,255,0.12);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,0.18);padding:8px 10px;border-radius:8px;color:#fff;cursor:pointer;font-weight:600;}
+.menu-list{position:fixed;top:52px;right:16px;background:#fff;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,0.12);overflow:hidden;display:none;z-index:70;}
+.menu-list a{display:block;padding:10px 16px;color:#333;text-decoration:none;border-bottom:1px solid #f0f0f0;}
+.menu-list a:last-child{border-bottom:none;}
+.hero-wrap{position:relative;min-height:70vh;display:flex;align-items:center;justify-content:center;overflow:hidden;}
+.hero-bg{position:absolute;inset:0;background-image:url('assets/images/hero.jpg');background-size:cover;background-position:center;transform:scale(1.06);filter:blur(4px) brightness(0.55);-webkit-filter:blur(4px) brightness(0.55);}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0.25),rgba(0,0,0,0.45));}
+.hero-inner{position:relative;z-index:10;padding:36px 20px;text-align:center;color:#fff;max-width:980px;width:100%;}
+.rating-compact{position:absolute;top:14px;right:14px;background:rgba(255,255,255,0.95);color:#111;padding:6px 10px;border-radius:8px;display:inline-flex;align-items:center;gap:8px;font-weight:700;z-index:30;box-shadow:0 6px 18px rgba(0,0,0,0.06);font-size:14px;}
+.rating-score{background:#fff2f6;color:#e60073;padding:4px 7px;border-radius:6px;font-weight:800;font-size:13px;border:1px solid #ffdce8;}
+.title{font-size:34px;margin:0 0 8px;line-height:1.05;font-weight:800;}
+.lead{font-size:16px;margin:0 0 18px;color:#f3e9ef;}
+.cta-row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:8px;}
+.btn-primary{background:var(--accent);color:#fff;padding:12px 22px;border-radius:30px;border:none;font-weight:800;text-decoration:none;cursor:pointer;box-shadow:0 8px 24px rgba(230,0,100,0.12);}
+.btn-primary:hover{background:var(--accent-dark);}
+.btn-ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,0.22);padding:10px 16px;border-radius:28px;cursor:pointer;}
+.container{max-width:920px;margin:28px auto;padding:0 18px;}
+.features{display:flex;gap:16px;flex-wrap:wrap;justify-content:center;margin-top:8px;}
+.feature{flex:1 1 260px;background:#fff;padding:16px;border-radius:10px;box-shadow:0 6px 18px rgba(0,0,0,0.06);text-align:left;}
+.testimonials{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:18px;}
+.testimonial{background:#fafafa;padding:14px;border-radius:8px;font-size:14px;}
+.modal-backdrop{position:fixed;inset:0;background:rgba(0,0,0,0.55);display:none;align-items:center;justify-content:center;padding:16px;z-index:200;}
+.modal{background:#fff;border-radius:10px;max-width:480px;width:100%;padding:18px;box-shadow:0 12px 32px rgba(0,0,0,0.25);}
+.form-row{display:flex;gap:8px;margin-bottom:10px;flex-wrap:wrap;}
+.form-row input,.form-row select{flex:1 1 auto;padding:10px;border-radius:6px;border:1px solid #ddd;font-size:14px;}
+.small{font-size:13px;color:var(--muted);margin-top:8px;}
+.results{margin-top:12px;background:#fff6f8;padding:12px;border-radius:8px;border:1px solid #ffeef4;max-height:240px;overflow:auto;}
+.match-item{padding:8px 6px;border-bottom:1px solid #f4f4f4;font-size:14px;}
+footer{padding:20px 10px;text-align:center;color:#666;font-size:13px;background:#fff;margin-top:28px;}
+@media(max-width:720px){.title{font-size:22px}.rating-compact{top:10px;right:10px;font-size:13px}.topbar{right:10px}}
+</style>
+</head>
+<body>
+  <div class="topbar">
+    <button id="menuBtn" class="menu-btn">☰ Menu</button>
+    <div id="menuList" class="menu-list" aria-hidden="true">
+      <a href="#about">About</a>
+      <a href="#members">Members</a>
+      <a href="#join">Join Free</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+
+  <header class="hero-wrap" role="banner">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="hero-overlay" aria-hidden="true"></div>
+
+    <div class="rating-compact" aria-hidden="false">
+      <div class="rating-score">4.24</div>
+      <div class="stars">⭐</div>
+      <div style="font-size:13px;color:#444;margin-left:4px;">(33,002+)</div>
+    </div>
+
+    <div class="hero-inner" role="main">
+      <h1 class="title">Find Real People Near You Tonight</h1>
+      <p class="lead">Meet verified singles from USA, UK & Canada. Fast sign-up, private chats, and real connections.</p>
+      <div class="cta-row">
+        <a href="https://smartdtsecure.com/S4PTbHKrnS" class="btn-primary" id="startNow" target="_blank" rel="noopener">Start Free Now</a>
+        <button id="openFinder" class="btn-ghost">See who's free tonight</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" id="about">
+    <section class="features">
+      <div class="feature">
+        <h3>Verified Profiles</h3>
+        <p>Most profiles are verified to keep the experience real and safe.</p>
+      </div>
+      <div class="feature">
+        <h3>Instant Chat</h3>
+        <p>Start conversations immediately after joining — no long waits.</p>
+      </div>
+      <div class="feature">
+        <h3>Privacy First</h3>
+        <p>Your information remains private. No sharing with third parties.</p>
+      </div>
+    </section>
+
+    <section style="margin-top:26px;" id="members">
+      <h2 style="text-align:center">What Members Say</h2>
+      <div class="testimonials">
+        <div class="testimonial">
+          <p>"I met someone within a week. The process was simple and secure."</p>
+          <strong>- James, USA</strong>
+        </div>
+        <div class="testimonial">
+          <p>"Real people, real conversations. Highly recommend."</p>
+          <strong>- Sarah, UK</strong>
+        </div>
+        <div class="testimonial">
+          <p>"Easy to use and full of active members in my area."</p>
+          <strong>- Mark, Canada</strong>
+        </div>
+      </div>
+    </section>
+
+    <section style="margin-top:26px;text-align:center;" id="join">
+      <h2>Ready to see matches?</h2>
+      <p class="small">Click "See who's free tonight" to check matches near your area and start for free.</p>
+      <a href="https://smartdtsecure.com/S4PTbHKrnS" class="btn-primary" style="margin-top:12px;display:inline-block" target="_blank" rel="noopener">Start Free Now</a>
+    </section>
+  </main>
+
+  <div id="modalBackdrop" class="modal-backdrop" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="finderTitle">
+      <div id="finderContent">
+        <h2 id="finderTitle">Who's free near you tonight?</h2>
+        <div style="margin-top:8px;color:#666;font-size:13px;">Enter your city or zip code and choose her age range.</div>
+
+        <div class="form-row" style="margin-top:12px;">
+          <select id="country">
+            <option value="USA">United States</option>
+            <option value="UK">United Kingdom</option>
+            <option value="Canada">Canada</option>
+          </select>
+          <input type="text" id="location" placeholder="Your city or zip code" />
+        </div>
+
+        <div class="form-row">
+          <select id="ageRange">
+            <option value="18-25">18-25</option>
+            <option value="26-35">26-35</option>
+            <option value="36-45">36-45</option>
+            <option value="46+">46+</option>
+          </select>
+          <button id="showMatches" class="btn-primary" style="padding:10px 14px">Find Matches</button>
+        </div>
+
+        <div id="searching" class="small" style="display:none;margin-top:8px;">Searching nearby users...</div>
+        <div id="results" class="results" style="display:none;"></div>
+
+        <div id="finalCta" style="display:none;margin-top:12px;text-align:center;">
+          <p style="margin:0 0 8px;">Want to chat with them? Create your free account to connect.</p>
+          <a id="finalLink" href="https://smartdtsecure.com/S4PTbHKrnS" class="btn-primary" target="_blank" rel="noopener">Start Free Now</a>
+        </div>
+
+        <div style="margin-top:10px;text-align:right;">
+          <button id="closeModal" style="background:none;border:none;color:#777;cursor:pointer;font-size:13px;">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer id="contact">
+    <div>© 2025 Dating Network. All rights reserved.</div>
+    <div style="margin-top:6px;color:#999;font-size:13px;">For adults 18+ only. This is not a guarantee of results. By joining, you agree to our Terms & Privacy Policy.</div>
+  </footer>
+
+  <script>
+  // Menu toggle
+  const menuBtn = document.getElementById('menuBtn');
+  const menuList = document.getElementById('menuList');
+  menuBtn.addEventListener('click', ()=>{ const open = menuList.style.display === 'block'; menuList.style.display = open ? 'none' : 'block'; menuList.setAttribute('aria-hidden', open ? 'true' : 'false'); });
+
+  // Modal logic
+  const openBtn = document.getElementById('openFinder');
+  const modal = document.getElementById('modalBackdrop');
+  const closeBtn = document.getElementById('closeModal');
+  const showBtn = document.getElementById('showMatches');
+  const searching = document.getElementById('searching');
+  const resultsEl = document.getElementById('results');
+  const finalCta = document.getElementById('finalCta');
+  const countryEl = document.getElementById('country');
+
+  const femaleNames = {
+    "USA": ["Emily, 25","Olivia, 27","Sophia, 24","Mia, 28","Ava, 26","Isabella,29","Charlotte,28"],
+    "UK": ["Emily, 25","Sophie, 26","Olivia, 27","Amelia, 24","Isabella, 29","Mia,27"],
+    "Canada": ["Emma, 26","Olivia, 25","Ava, 27","Sophia, 24","Chloe, 28","Hannah,26"]
+  };
+
+  function openModal(){ modal.style.display='flex'; modal.setAttribute('aria-hidden','false'); document.getElementById('location').focus(); }
+  function closeModalFunc(){ modal.style.display='none'; modal.setAttribute('aria-hidden','true'); resetFinder(); }
+
+  function resetFinder(){ searching.style.display='none'; resultsEl.style.display='none'; resultsEl.innerHTML=''; finalCta.style.display='none'; }
+
+  openBtn.addEventListener('click', openModal);
+  closeBtn.addEventListener('click', closeModalFunc);
+
+  showBtn.addEventListener('click', function(){
+    const loc = document.getElementById('location').value.trim();
+    const country = countryEl.value;
+    if(!loc){ alert('Please enter your city or zip code.'); return; }
+    searching.style.display='block';
+    resultsEl.style.display='none';
+    finalCta.style.display='none';
+    resultsEl.innerHTML='';
+    setTimeout(()=>{
+      searching.style.display='none';
+      const pool = femaleNames[country] || [];
+      const count = Math.min(3, pool.length);
+      const selected = [];
+      while(selected.length < count){
+        const pick = pool[Math.floor(Math.random()*pool.length)];
+        if(!selected.includes(pick)) selected.push(pick);
+      }
+      resultsEl.style.display='block';
+      resultsEl.innerHTML = '<strong>'+selected.length+' matches found near '+loc+', '+country+':</strong><br/>';
+      selected.forEach(n=>{ const div = document.createElement('div'); div.className = 'match-item'; div.textContent = n; resultsEl.appendChild(div); });
+      finalCta.style.display='block';
+    }, 900);
+  });
+
+  modal.addEventListener('click', function(e){ if(e.target === modal){ closeModalFunc(); } });
+
+  // Replace https://smartdtsecure.com/S4PTbHKrnS placeholders
+  const offerLink = "https://smartdtsecure.com/S4PTbHKrnS";
+  document.querySelectorAll('a[href="https://smartdtsecure.com/S4PTbHKrnS"]').forEach(a=>a.href = offerLink);
+  const finalLinkEl = document.getElementById('finalLink');
+  if(finalLinkEl) finalLinkEl.href = offerLink;
+  const startNow = document.getElementById('startNow');
+  if(startNow) startNow.href = offerLink;
+  </script>
+</body>
+</html>
